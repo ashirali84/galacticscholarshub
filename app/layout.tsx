@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Glactic Schoolar Hub",
+  title: "Galactic Scholars Hub",
   description: "Its Our children Future",
 };
 
